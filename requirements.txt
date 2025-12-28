@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+scipy
+streamlit
+python-dotenv
+tqdm
